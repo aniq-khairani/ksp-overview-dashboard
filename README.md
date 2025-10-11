@@ -11,3 +11,5 @@ remark: data shown is not the updated
 
 ## 🛠 Tools Used
 - Power BI
+- Java API
+- Python
